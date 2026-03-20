@@ -1,0 +1,6 @@
+// src/App.tsx
+<motion.img 
+  ...
+  src={image || undefined} // Fixed: Passing undefined instead of ""
+  ...
+/>
